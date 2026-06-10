@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume | Devidas Kulkarni</title>
+    <style>
+        :root {
+            --bg: #080606;
+            --red: #ff243d;
+            --yellow: #ffd43b;
+            --text: #f6efe5;
+            --muted: #b8aaa0;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 2rem;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 20% 20%, rgba(255, 36, 61, 0.18), transparent 24rem),
+                radial-gradient(circle at 80% 20%, rgba(255, 212, 59, 0.14), transparent 24rem),
+                var(--bg);
+            font-family: "Segoe UI", Arial, sans-serif;
+        }
+
+        main {
+            width: min(820px, 100%);
+            border: 1px solid rgba(255, 212, 59, 0.3);
+            border-radius: 8px;
+            padding: clamp(1.2rem, 4vw, 2.5rem);
+            background: rgba(18, 12, 10, 0.88);
+            box-shadow: 0 0 32px rgba(255, 36, 61, 0.24);
+        }
+
+        h1 {
+            margin: 0;
+            font-size: clamp(2rem, 6vw, 4rem);
+            color: var(--yellow);
+            text-shadow: 0 0 24px rgba(255, 212, 59, 0.4);
+        }
+
+        h2 {
+            margin-top: 2rem;
+            color: var(--red);
+        }
+
+        p,
+        li {
+            color: var(--muted);
+            line-height: 1.65;
+        }
+
+        a {
+            color: var(--yellow);
+        }
+
+        .profile-header {
+            display: grid;
+            grid-template-columns: 160px 1fr;
+            gap: 1.5rem;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .profile-image {
+            width: 160px;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 24px;
+            border: 2px solid rgba(255, 212, 59, 0.35);
+            box-shadow: 0 18px 42px rgba(255, 36, 61, 0.2);
+        }
+
+        .tagline {
+            color: var(--text);
+            font-size: 1.15rem;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="profile-header">
+            <img class="profile-image" src="assets/devidas-kulkarni-photo.jpeg" alt="Photo of Devidas Kulkarni">
+            <div>
+                <h1>Devidas Kulkarni</h1>
+                <p class="tagline">Third Year Diploma Student | Aspiring AI Engineer</p>
+                <p>Email: <a href="mailto:deva72199665@gmail.com">deva72199665@gmail.com</a> | WhatsApp: <a href="https://wa.me/917219438587" target="_blank" rel="noreferrer">7219438587</a> | LinkedIn: <a href="https://www.linkedin.com/in/devidas-kulkarni-45a081373" target="_blank" rel="noreferrer">linkedin.com/in/devidas-kulkarni-45a081373</a></p>
+            </div>
+        </div>
+
+        <h2>Profile</h2>
+        <p>Diploma student focused on Python, Java, SQL, machine learning basics, AI prototypes, chatbots, and data visualization tools.</p>
+
+        <h2>Projects</h2>
+        <ul>
+            <li>Student Grading System: dashboard-style academic analytics with simulated live data.</li>
+            <li>AI Chatbot: interactive portfolio assistant for project and skill questions.</li>
+            <li>Data Visualization Tools: hover-reactive charts for study and performance signals.</li>
+        </ul>
+
+        <h2>Skills</h2>
+        <p>Python, Java, SQL, Machine Learning Fundamentals, Data Analysis, Web Development, Problem Solving.</p>
+
+        <p><a href="index.html">Back to portfolio</a></p>
+    </main>
+</body>
+</html>

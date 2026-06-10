@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devidas Kulkarni | Student AI Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <canvas id="neural-bg" aria-hidden="true"></canvas>
+    <div class="ambient-grid" aria-hidden="true"></div>
+
+    <nav class="topbar" aria-label="Primary navigation">
+        <a class="brand" href="#intro" aria-label="Devidas Kulkarni home">DK<span>folio</span></a>
+        <div class="nav-links">
+            <a href="#about">Timeline</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#daily">Daily AI</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="intro" class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">Third Year Diploma Student / AI Learning Track</p>
+                <h1 class="glitch" data-text="Hello, I'm Devidas Kulkarni">Hello, I'm Devidas Kulkarni</h1>
+                <p class="subtitle">Third Year Diploma Student | Aspiring AI Engineer</p>
+                <div class="hero-actions">
+                    <a class="neon-button" href="#projects">View Projects</a>
+                    <a class="ghost-button" href="#contact">Connect</a>
+                </div>
+            </div>
+
+            <div class="hero-side">
+                <figure class="profile-card">
+                    <div class="profile-ring">
+                        <img src="devidas-kulkarni-professional.png" alt="Professional portrait of Devidas Kulkarni">
+                    </div>
+                    <figcaption>
+                        <strong>Devidas Kulkarni</strong>
+                        <span>3rd Year Diploma Student</span>
+                    </figcaption>
+                </figure>
+
+                <aside class="lab-panel">
+                    <div class="panel-row">
+                        <span>Local Time</span>
+                        <strong id="clock">00:00:00</strong>
+                    </div>
+                    <div class="quote-box">
+                        <span>Daily Focus</span>
+                        <p id="quote">Loading quote...</p>
+                    </div>
+                    <div class="scanline-card">
+                        <span class="status-dot"></span>
+                        Learning dashboard active
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section id="about" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Real Milestones</p>
+                <h2>About Me</h2>
+            </div>
+            <div class="timeline" id="timeline">
+                <button class="timeline-card is-open" type="button">
+                    <span class="year">2021</span>
+                    <h3>School Academic Foundation</h3>
+                    <p>Built strong fundamentals in mathematics, science, and problem solving while exploring how technology shapes everyday life.</p>
+                    <small>Click cards to expand or collapse milestones.</small>
+                </button>
+                <button class="timeline-card" type="button">
+                    <span class="year">2023</span>
+                    <h3>First Serious Code Builds</h3>
+                    <p>Started turning classroom logic into working software: grading tools, small utilities, and database-backed practice projects.</p>
+                    <small>Focus: Python, Java, SQL, debugging discipline.</small>
+                </button>
+                <button class="timeline-card" type="button">
+                    <span class="year">2024</span>
+                    <h3>Coding Competitions</h3>
+                    <p>Practiced timed problem solving, algorithmic thinking, and clean implementation under pressure in student coding contests.</p>
+                    <small>Focus: arrays, strings, loops, data structures.</small>
+                </button>
+                <button class="timeline-card" type="button">
+                    <span class="year">2025</span>
+                    <h3>Hackathon Mindset</h3>
+                    <p>Moved from code exercises to project thinking: user needs, fast prototyping, teamwork, demos, and practical AI ideas.</p>
+                    <small>Focus: prototypes that explain themselves.</small>
+                </button>
+                <button class="timeline-card" type="button">
+                    <span class="year">2026</span>
+                    <h3>AI Engineer Path</h3>
+                    <p>Building a portfolio around education analytics, chatbots, data visualization, and small AI demos that can be explained clearly.</p>
+                    <small>Current mission: learn deeply, build visibly.</small>
+                </button>
+            </div>
+        </section>
+
+        <section id="skills" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Practical Toolchain</p>
+                <h2>Skills</h2>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card" style="--level: 88%">
+                    <div class="skill-icon python-icon" aria-hidden="true"><span></span></div>
+                    <h3>Python</h3>
+                    <div class="progress"><span></span></div>
+                    <p>Automation, data handling, AI prototypes</p>
+                </article>
+                <article class="skill-card" style="--level: 76%">
+                    <div class="skill-icon java-icon" aria-hidden="true"><span></span></div>
+                    <h3>Java</h3>
+                    <div class="progress"><span></span></div>
+                    <p>OOP, logic building, academic systems</p>
+                </article>
+                <article class="skill-card" style="--level: 82%">
+                    <div class="skill-icon sql-icon" aria-hidden="true"><span></span></div>
+                    <h3>SQL</h3>
+                    <div class="progress"><span></span></div>
+                    <p>Queries, reports, relational data models</p>
+                </article>
+                <article class="skill-card" style="--level: 70%">
+                    <div class="skill-icon ml-icon" aria-hidden="true"><span></span></div>
+                    <h3>Machine Learning</h3>
+                    <div class="progress"><span></span></div>
+                    <p>Classification, prediction, evaluation</p>
+                </article>
+            </div>
+
+            <div class="code-lab">
+                <div class="window-bar">
+                    <span></span><span></span><span></span>
+                    <strong>sentiment_demo.py</strong>
+                </div>
+                <div class="code-layout">
+                    <pre><code>def predict_sentiment(text):
+    positive = ["great", "love", "win", "smart"]
+    negative = ["bad", "slow", "hate", "fail"]
+    score = sum(word in text for word in positive)
+    score -= sum(word in text for word in negative)
+    return "positive" if score > 0 else "needs review"</code></pre>
+                    <div class="demo-console">
+                        <label for="sentiment-input">Run a simple AI sentiment demo</label>
+                        <textarea id="sentiment-input">I love building smart AI projects</textarea>
+                        <button class="neon-button" id="sentiment-run" type="button">Run Analysis</button>
+                        <output id="sentiment-output">Awaiting input...</output>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Student Projects</p>
+                <h2>Projects</h2>
+            </div>
+            <div class="project-grid">
+                <article class="project-card flip-card">
+                    <div class="project-face">
+                        <h3>Student Grading System</h3>
+                        <p>Mock academic analytics dashboard with live simulation.</p>
+                        <div class="grade-dashboard">
+                            <div><span>Average</span><strong id="avg-grade">84%</strong></div>
+                            <div><span>Students</span><strong id="student-count">128</strong></div>
+                            <div><span>Pass Rate</span><strong id="pass-rate">91%</strong></div>
+                        </div>
+                        <button class="ghost-button" id="simulate-grades" type="button">Simulate Data</button>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>AI Chatbot</h3>
+                    <p>Mini assistant that answers portfolio and AI learning questions.</p>
+                    <div class="chatbox">
+                        <div id="chat-log" class="chat-log" aria-live="polite"></div>
+                        <div class="chat-controls">
+                            <input id="chat-input" type="text" placeholder="Ask about skills or projects">
+                            <button id="chat-send" type="button">Send</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <h3>Data Visualization Tools</h3>
+                    <p>Hover-reactive charts for study, grades, and habit signals.</p>
+                    <div class="viz" aria-label="Animated skill chart">
+                        <button style="--bar: 62%" data-tip="Study consistency 62%">Study</button>
+                        <button style="--bar: 78%" data-tip="Coding hours 78%">Code</button>
+                        <button style="--bar: 54%" data-tip="Revision health 54%">Revise</button>
+                        <button style="--bar: 86%" data-tip="Project progress 86%">Build</button>
+                    </div>
+                    <p class="chart-readout" id="chart-readout">Hover a bar to inspect the signal.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="daily" class="section">
+            <div class="section-heading">
+                <p class="eyebrow">Learning Beyond Class</p>
+                <h2>AI in My Daily Life</h2>
+            </div>
+            <div class="daily-grid">
+                <article>
+                    <span>01</span>
+                    <h3>Study Schedule Predictor</h3>
+                    <p>Uses exam dates, energy levels, and past revision time to suggest what to study next.</p>
+                </article>
+                <article>
+                    <span>02</span>
+                    <h3>Habit Pattern Analyzer</h3>
+                    <p>Turns sleep, coding, and focus notes into simple trend signals for better routines.</p>
+                </article>
+                <article>
+                    <span>03</span>
+                    <h3>Learning Recommender</h3>
+                    <p>Ranks tutorials, projects, and papers by what best supports the current AI goal.</p>
+                </article>
+            </div>
+            <div class="til-panel">
+                <span>Today I Learned</span>
+                <p id="til">Loading today's AI fact...</p>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact-section">
+            <div class="section-heading">
+                <p class="eyebrow">Open to Connect</p>
+                <h2>Contact</h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-buttons">
+                    <a class="contact-button" href="mailto:deva72199665@gmail.com">Email</a>
+                    <a class="contact-button" href="https://wa.me/917219438587" target="_blank" rel="noreferrer">WhatsApp</a>
+                    <a class="contact-button" href="https://www.linkedin.com/in/devidas-kulkarni-45a081373" target="_blank" rel="noreferrer">LinkedIn</a>
+                    <a class="contact-button" href="https://github.com/devidas-kulkarni" target="_blank" rel="noreferrer">GitHub</a>
+                </div>
+                <a class="resume-qr" href="resume.html" aria-label="Open Devidas Kulkarni resume">
+                    <div id="qrcode"></div>
+                    <p>Scan or click for resume</p>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 Devidas Kulkarni | Student portfolio for projects, learning, and AI growth</p>
+    </footer>
+</body>
+</html>
